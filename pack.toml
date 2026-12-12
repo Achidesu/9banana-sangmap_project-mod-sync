@@ -1,0 +1,11 @@
+name = "sangmap"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ba1c41d42026055781d28c28800b3bde27c831d0a2d81abeae8b4c7cc094f85a"
+
+[versions]
+minecraft = "1.20.1"
+fabric = "0.20.1"
