@@ -171,6 +171,11 @@ hash = "d7a497008f84eef004837057fce5118284e261b4f7a230994ff64bbcbfdf1462"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "9c68cd0b201d2c2e60b7641243d62146608d6abba963dde8ec319bc29d33e334"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "f9a9c8ed2796754740c54834412c692ad6c2ab0e46af368b31d57c9a37735fb7"
 metafile = true

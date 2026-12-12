@@ -1,0 +1,12 @@
+name = "Distant Horizons"
+filename = "DistantHorizons-3.4.1-1.20.1-fabric-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/OyenP0BB/DistantHorizons-3.4.1-1.20.1-fabric-forge.jar"
+hash-format = "sha1"
+hash = "b823027f82f214f7abd3de422923cb7cfd6ec2a3"
+
+[update.modrinth]
+mod-id = "uCdwusMi"
+version = "OyenP0BB"
