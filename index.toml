@@ -6,6 +6,11 @@ hash = "616984782fb6056c5aa9c71f591c424abe39ffa59c584aa2e2b7db88bb8488e2"
 metafile = true
 
 [[files]]
+file = "mods/continuity.pw.toml"
+hash = "3d6cda03ba1c2dd98171a135959b5f51e6c8df6097c40741c4456ad0bf4a55a8"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "cad42f4771f458fddf1bec420e465d01ab51dde046a6fcc88d4f747aaa8d83ef"
 metafile = true
@@ -51,6 +56,11 @@ hash = "9e53d9d1685f21b20997bad1c45bda324155d3a1fc845c1fc36ee1412669acfb"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "c7dea4f3952f8fa726e442c926d915ccb32d60ad60481d479b6cbe6560b741f3"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-farm-charm.pw.toml"
 hash = "08a0cbc2d236ce6febdb87f1d612836eda334ef636fd5782e31aa794e937fe01"
 metafile = true
@@ -66,6 +76,11 @@ hash = "fdee4fc03e0db36c3bbb2f2c3ede2eaa098cc7098e8f58a02723f21723197433"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "7d7180743a919a5456aa1770f9b5d82ebebc4534df8033a4f9b598eec901580b"
+metafile = true
+
+[[files]]
 file = "mods/memoryleakfix.pw.toml"
 hash = "4d518fd8b6a9775a6ca7ba49ab9dba1ed7ffa7873881cccc9b119611687642c2"
 metafile = true
@@ -73,6 +88,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "5cca52b6672e2fc9ff5746c5f2ba8c6db718671fbcab9493e76a9aeca5e3a078"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "499c160834cb86b09e09f7e78142640aadb79df9cd59f6dcb73179c2b87c45d4"
 metafile = true
 
 [[files]]
@@ -98,6 +118,11 @@ metafile = true
 [[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "16863cc3cc9ed9d13dacb7333892aed02f55a8275de82febb442dbec107d1b19"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "49657ab14b96248c01c8f7493ff6a36f1ec7332572e73e1df333adeecb719aff"
 metafile = true
 
 [[files]]
