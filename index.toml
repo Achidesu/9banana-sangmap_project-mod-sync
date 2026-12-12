@@ -179,3 +179,8 @@ metafile = true
 file = "mods/another-furniture.pw.toml"
 hash = "2a114926d5ee1af8533db8bce376180ed9aa2fd94a80e84c1bc4457b10ad30a6"
 metafile = true
+
+[[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "5c9aa6a041f57461e3ce21186f32b53b4818c1510f1a6f5ca7a7f0cfcd606081"
+metafile = true
