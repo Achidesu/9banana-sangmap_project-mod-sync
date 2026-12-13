@@ -11,6 +11,11 @@ hash = "3d6cda03ba1c2dd98171a135959b5f51e6c8df6097c40741c4456ad0bf4a55a8"
 metafile = true
 
 [[files]]
+file = "mods/plasmo-voice.pw.toml"
+hash = "53a3dd2890b4f393915751e3d603c1f256dccaec0914f82725dd3a59157a33ca"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "cad42f4771f458fddf1bec420e465d01ab51dde046a6fcc88d4f747aaa8d83ef"
 metafile = true
@@ -116,6 +121,11 @@ hash = "0c9a2ea1f40bbc7392d980a252f03e40ccb5258b7e26aaef5368157ba07157a8"
 metafile = true
 
 [[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "64927a5168b2a4d092258b93a789c2b31dc7ef220196de208287c67f1e1b0516"
+metafile = true
+
+[[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "16863cc3cc9ed9d13dacb7333892aed02f55a8275de82febb442dbec107d1b19"
 metafile = true
@@ -163,6 +173,21 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "7543635d3b4ea976c84543111f3a00b7589e515bc448fd4894acc6dc4f303294"
+metafile = true
+
+[[files]]
+file = "mods/higher-heights-datapack.pw.toml"
+hash = "b6ab5055eee365de17b946c599e8605041dbb6ba661f04d247c280622c095f15"
+metafile = true
+
+[[files]]
+file = "mods/tntutils.pw.toml"
+hash = "7f7f79ed31bf4c65fb9d68791e4f19da974eb2dcc8923f5d9de76b88d5018a12"
+metafile = true
+
+[[files]]
+file = "mods/figura.pw.toml"
+hash = "9876141b80621bc941849ee78bcf8c93bfb209c5382d912d65dae21e8b259888"
 metafile = true
 
 [[files]]

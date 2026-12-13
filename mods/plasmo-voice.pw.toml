@@ -1,0 +1,12 @@
+name = "Plasmo Voice"
+filename = "plasmovoice-fabric-1.20.1-2.1.17.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/rFDDAPes/plasmovoice-fabric-1.20.1-2.1.17.jar"
+hash-format = "sha1"
+hash = "d6a2e19c985067895a4be8b21c413d3d130ee55a"
+
+[update.modrinth]
+mod-id = "1bZhdhsH"
+version = "rFDDAPes"
