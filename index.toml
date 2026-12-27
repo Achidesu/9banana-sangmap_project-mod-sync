@@ -1,6 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/talk-skin.pw.toml"
+hash = "26fe9c59dbc9a127d1a84202ae1f3dc6fe62af554e4651f8185d019b049a0f34"
+metafile = true
+
+[[files]]
+file = "mods/talkskin.pw.toml"
+hash = "928264a368bee37dc5a72c1d4a46b67d56405c85c933dd659df92deba049b03d"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "616984782fb6056c5aa9c71f591c424abe39ffa59c584aa2e2b7db88bb8488e2"
 metafile = true

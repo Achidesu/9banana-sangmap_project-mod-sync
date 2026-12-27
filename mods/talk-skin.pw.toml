@@ -1,0 +1,8 @@
+name = "Talk Skin"
+filename = "talkskin-fabric-1.0.0-client.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Achidesu/9banana-sangmap_project-mod-sync/releases/download/modsync-jars-main/6e8b6f80-talkskin-fabric-1.0.0-client.jar"
+hash-format = "sha1"
+hash = "6e8b6f80bf312aa7807e9807b6465d3b38d4c338"
